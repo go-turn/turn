@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/chromedp/cdproto v0.160.12
-	github.com/chromedp/chromedp v0.24.0
+	github.com/chromedp/chromedp v0.24.1
 	github.com/go-authn/oidc v0.8.1
 	github.com/go-authn/rp v0.6.0
 	github.com/grpc-transports/websocket v0.4.0
